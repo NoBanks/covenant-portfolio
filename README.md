@@ -8,9 +8,9 @@
 
 ## What it is
 
-COVENANT is portfolio risk monitoring for private credit funds, family offices, and asset managers who can't put their portfolio company financials into a third-party cloud LLM. The whole pipeline runs on the customer's own hardware. Document ingestion, covenant tracking, contagion radar, alert generation — all sovereign, all on-premises.
+COVENANT is portfolio risk monitoring for private credit funds, family offices, and asset managers who can't put their portfolio company financials into a third-party cloud LLM. The whole pipeline runs on the customer's own hardware. Document ingestion, covenant tracking, contagion radar, alert generation, all sovereign, all on-premises.
 
-Pronounced "COV-uh-nint" — a legal mechanism, not a software portmanteau.
+Pronounced "COV-uh-nint", a legal mechanism, not a software portmanteau.
 
 ---
 
