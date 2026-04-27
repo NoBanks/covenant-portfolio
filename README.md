@@ -20,15 +20,15 @@ Three short deck videos with original NoBanks music.
 
 **The contagion radar:**
 
-<!-- DROP-VIDEO-1 -->
+https://github.com/user-attachments/assets/137895aa-c0d0-4607-9b27-2c637b37159f
 
 **The sovereign risk architecture:**
 
-<!-- DROP-VIDEO-2 -->
+https://github.com/user-attachments/assets/8d3a6cb6-3d94-49b3-93ac-aee7643dea50
 
 **The procurement and architecture brief:**
 
-<!-- DROP-VIDEO-3 -->
+https://github.com/user-attachments/assets/3826b4c3-7dbd-43da-b4dd-6fd76e58167d
 
 ---
 
